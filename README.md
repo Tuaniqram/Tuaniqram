@@ -1,137 +1,111 @@
 <div align="center">
 
-```
- ████████╗██╗   ██╗ █████╗ ███╗   ██╗██╗ ██████╗ ██████╗  █████╗ ███╗   ███╗
- ╚══██╔══╝██║   ██║██╔══██╗████╗  ██║██║██╔════╝ ██╔══██╗██╔══██╗████╗ ████║
-    ██║   ██║   ██║███████║██╔██╗ ██║██║██║  ███╗██████╔╝███████║██╔████╔██║
-    ██║   ██║   ██║██╔══██║██║╚██╗██║██║██║   ██║██╔══██╗██╔══██║██║╚██╔╝██║
-    ██║   ╚██████╔╝██║  ██║██║ ╚████║██║╚██████╔╝██║  ██║██║  ██║██║ ╚═╝ ██║
-    ╚═╝    ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═══╝╚═╝ ╚═════╝ ╚═╝  ╚═╝╚═╝  ╚═╝╚═╝     ╚═╝
-```
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,60:161b22,100:1f2937&height=230&section=header&text=Tuan%20Iqram&fontSize=72&fontColor=58a6ff&fontAlignY=40&animation=fadeIn" alt="Tuan Iqram" />
 
-</div>
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=AI+Engineer+%C2%B7+Full-Stack+Developer;Building+intelligent+systems+that+scale;LLM+agents+%C2%B7+RAG+pipelines+%C2%B7+Clean+architecture;Turning+complex+problems+into+elegant+products" alt="Typing SVG" />
+</a>
 
-<div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2500&pause=800&color=FF0080&center=true&vCenter=true&width=450&lines=%3E+System+Online...+Tuaniqram;%3E+AI+Enthusiast+%26%26+Builder;%3E+Full-Stack+Developer;%3E+Cyberpunk+Mindset" alt="Typing SVG" />
-</div>
+<br/><br/>
 
-<br/>
-
-<p align="center">
-  <img src="https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExOXJhaTZuOWt5aGM1bnRvZmFseWt1eHI3MnV2em5xcDRtODFhemk0MyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1n1UqtkM90IaPsN8h1/giphy.gif" width="400" alt="Cyberpunk Robot" />
-</p>
-
-<br/>
-
-<div align="center">
-
-```diff
-+ 🔥 SYSTEM STATUS: ONLINE
-! 👾 NAME: TUAN IQRAM
-- 📍 LOCATION: MALAYSIA
-# ⚡ FOCUS: AI & FULL-STACK DEVELOPMENT
-```
+<a href="https://github.com/Tuaniqram?tab=followers">
+  <img src="https://img.shields.io/github/followers/Tuaniqram?style=flat-square&logo=github&label=Followers&labelColor=0d1117&color=1f6feb" alt="Followers" />
+</a>
+<a href="https://github.com/Tuaniqram?tab=repositories">
+  <img src="https://img.shields.io/github/stars/Tuaniqram?style=flat-square&logo=github&label=Stars&labelColor=0d1117&color=bc8cff" alt="Stars" />
+</a>
+<img src="https://komarev.com/ghpvc/?username=Tuaniqram&label=Profile%20Views&color=0d1117&style=flat-square" alt="Profile views" />
 
 </div>
 
 ---
 
-<div align="center">
-
-[![Views](https://img.shields.io/badge/PROFILE_VIEWS-896-FF0080?style=for-the-badge&logo=eye&logoColor=white&labelColor=0a0a0f)](https://github.com/Tuaniqram)
-[![Followers](https://img.shields.io/github/followers/Tuaniqram?style=for-the-badge&logo=github&logoColor=white&color=00FFF0&labelColor=0a0a0f)](https://github.com/Tuaniqram?tab=followers)
-[![Stars](https://img.shields.io/github/stars/Tuaniqram?style=for-the-badge&logo=star&logoColor=white&color=FF0080&labelColor=0a0a0f)](https://github.com/Tuaniqram?tab=repositories)
-
-</div>
-
----
-
-## ⚡ About the Cyber
-
-```yaml
-status:       online
-designation:  AI Engineer & Full-Stack Architect
-neural_link:  Building intelligent systems
-current_mission: |
-  - AI-powered interview agents
-  - Scalable backend architecture
-  - Cyberpunk-level automation
-hobbies:      [code, coffee, cyberpunk, AI experiments]
-```
-
-> _"In a world of silicon and code, I build the future."_
-
----
-
-## 🛠️ Neural Arsenal
+## About
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,python,java,html,css,angular,react,django,flask,spring,supabase,firebase,docker,kubernetes,git,maven,postgres,mysql&perline=9&theme=dark" />
+  <em>I design and build AI-powered products and the systems behind them — from LLM agents and retrieval pipelines to the APIs, data models, and interfaces that make them feel effortless.</em>
+</p>
+
+- **Focus** — AI engineering, full-stack architecture, and developer tooling
+- **Currently building** — AI interview agents, RAG-powered applications, and scalable backend services
+- **Toolbox** — Python, TypeScript, Angular, React, Django, Spring, Docker, Kubernetes
+- **Open to** — Collaboration on ambitious AI and product-driven work
+
+---
+
+## Tech Stack
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=ts,js,python,java,html,css,angular,react,django,flask,spring,supabase,firebase,docker,kubernetes,git,postgres,mysql&perline=9&theme=dark" alt="Tech stack" />
 </p>
 
 ---
 
-## 📊 Neural Readings
+## GitHub Stats
 
 <p align="center">
-  <img width="48%" src="https://gh-readme-stats.vercel.app/api?username=Tuaniqram&show_icons=true&theme=radical&hide_border=true&bg_color=0a0a0f&title_color=FF0080&icon_color=00FFF0&text_color=ffffff&border_color=FF0080" />
-  <img width="48%" src="https://gh-readme-stats.vercel.app/api/top-langs/?username=Tuaniqram&layout=compact&theme=radical&hide_border=true&bg_color=0a0a0f&title_color=FF0080&icon_color=00FFF0&text_color=ffffff&border_color=FF0080" />
+  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Tuaniqram&theme=github_dark" alt="Profile details" />
 </p>
 
 <p align="center">
-  <img width="60%" src="https://github-readme-streak-stats-eight.vercel.app?user=Tuaniqram&theme=radical&hide_border=true&background=0a0a0f&stroke=FF0080&ring=00FFF0&fire=FF0080&currStreakNum=00FFF0&sideNums=FF0080&currStreakLabel=FF0080&sideLabels=ffffff&dates=888888" />
+  <img width="49%" src="https://gh-readme-stats.vercel.app/api?username=Tuaniqram&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=bc8cff&text_color=c9d1d9" alt="GitHub stats" />
+  <img width="49%" src="https://gh-readme-stats.vercel.app/api/top-langs/?username=Tuaniqram&layout=compact&langs_count=8&hide_border=true&bg_color=0d1117&title_color=58a6ff&text_color=c9d1d9" alt="Top languages" />
 </p>
 
----
-
-## 🐍 Contribution Matrix
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Tuaniqram/Tuaniqram/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
+  <img width="70%" src="https://github-readme-streak-stats-eight.vercel.app?user=Tuaniqram&hide_border=true&background=0d1117&stroke=30363d&ring=58a6ff&fire=bc8cff&currStreakNum=ffffff&currStreakLabel=58a6ff&sideNums=c9d1d9&sideLabels=c9d1d9&dates=8b949e" alt="GitHub streak" />
 </p>
 
 ---
 
-## 📦 Core Systems
+## Featured Work
 
 <p align="center">
   <a href="https://github.com/Tuaniqram/AI-Interview-Agent">
-    <img width="45%" src="https://gh-readme-stats.vercel.app/api/pin/?username=Tuaniqram&repo=AI-Interview-Agent&theme=radical&hide_border=true&bg_color=0a0a0f&title_color=FF0080&icon_color=00FFF0&text_color=ffffff&border_color=FF0080" />
+    <img width="49%" src="https://gh-readme-stats.vercel.app/api/pin/?username=Tuaniqram&repo=AI-Interview-Agent&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=bc8cff&text_color=c9d1d9" alt="AI Interview Agent" />
   </a>
   <a href="https://github.com/Tuaniqram/AIBIGWebsite">
-    <img width="45%" src="https://gh-readme-stats.vercel.app/api/pin/?username=Tuaniqram&repo=AIBIGWebsite&theme=radical&hide_border=true&bg_color=0a0a0f&title_color=FF0080&icon_color=00FFF0&text_color=ffffff&border_color=FF0080" />
+    <img width="49%" src="https://gh-readme-stats.vercel.app/api/pin/?username=Tuaniqram&repo=AIBIGWebsite&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=bc8cff&text_color=c9d1d9" alt="AIBIG Website" />
   </a>
 </p>
 <p align="center">
   <a href="https://github.com/Tuaniqram/ChatPDF-clone-llama2b">
-    <img width="45%" src="https://gh-readme-stats.vercel.app/api/pin/?username=Tuaniqram&repo=ChatPDF-clone-llama2b&theme=radical&hide_border=true&bg_color=0a0a0f&title_color=FF0080&icon_color=00FFF0&text_color=ffffff&border_color=FF0080" />
+    <img width="49%" src="https://gh-readme-stats.vercel.app/api/pin/?username=Tuaniqram&repo=ChatPDF-clone-llama2b&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=bc8cff&text_color=c9d1d9" alt="ChatPDF Clone" />
   </a>
   <a href="https://github.com/Tuaniqram/E-Wallet-Payment-System">
-    <img width="45%" src="https://gh-readme-stats.vercel.app/api/pin/?username=Tuaniqram&repo=E-Wallet-Payment-System&theme=radical&hide_border=true&bg_color=0a0a0f&title_color=FF0080&icon_color=00FFF0&text_color=ffffff&border_color=FF0080" />
+    <img width="49%" src="https://gh-readme-stats.vercel.app/api/pin/?username=Tuaniqram&repo=E-Wallet-Payment-System&hide_border=true&bg_color=0d1117&title_color=58a6ff&icon_color=bc8cff&text_color=c9d1d9" alt="E-Wallet Payment System" />
   </a>
 </p>
 
 ---
 
-## 🌐 Connect — Secure Channel
+## Contribution Graph
 
 <p align="center">
-  <a href="#"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=0a0a0f" /></a>
-  <a href="#"><img src="https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white&labelColor=0a0a0f" /></a>
-  <a href="https://github.com/Tuaniqram"><img src="https://img.shields.io/badge/GITHUB-00FFF0?style=for-the-badge&logo=github&logoColor=black&labelColor=0a0a0f" /></a>
-  <a href="mailto:tuaniqram@example.com"><img src="https://img.shields.io/badge/ENCRYPTED_MAIL-FF0080?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0a0a0f" /></a>
+  <img src="https://raw.githubusercontent.com/Tuaniqram/Tuaniqram/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
 </p>
 
 ---
+
+## Connect
+
+<p align="center">
+  <a href="https://github.com/Tuaniqram">
+    <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=c9d1d9" alt="GitHub" />
+  </a>
+  <a href="#">
+    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=58a6ff" alt="LinkedIn" />
+  </a>
+  <a href="#">
+    <img src="https://img.shields.io/badge/Instagram-0d1117?style=for-the-badge&logo=instagram&logoColor=bc8cff" alt="Instagram" />
+  </a>
+  <a href="mailto:tuaniqram@example.com">
+    <img src="https://img.shields.io/badge/Email-0d1117?style=for-the-badge&logo=gmail&logoColor=ea4335" alt="Email" />
+  </a>
+</p>
 
 <div align="center">
 
-```
- ╔══════════════════════════════════════════════════════════╗
- ║  [SYSTEM] Tuaniqram ONLINE  //  v2.0.1  //  ALL SYSTEMS NOMINAL  ║
- ╚══════════════════════════════════════════════════════════╝
-```
-
-**`[Tuaniqram] > Built with ❤️ in the neon-lit streets of the digital world`**
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:1f2937,60:161b22,100:0d1117&height=150&section=footer&reversal=true&text=Let%27s+build+something+exceptional&fontSize=22&fontColor=8b949e&fontAlignY=35" alt="Footer" />
 
 </div>
